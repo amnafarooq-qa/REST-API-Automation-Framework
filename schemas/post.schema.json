@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/post.schema.json",
+  "title": "Post",
+  "description": "JSONPlaceholder post response contract",
+  "type": "object",
+  "required": ["userId", "id", "title", "body"],
+  "properties": {
+    "userId": {"type": "integer", "minimum": 1},
+    "id": {"type": "integer", "minimum": 1},
+    "title": {"type": "string"},
+    "body": {"type": "string"}
+  },
+  "additionalProperties": true
+}
